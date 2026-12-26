@@ -31,10 +31,6 @@
 - Backend Development
 - Data Structures and Algorithms
 - Databases and SQL
-  <div style="display: inline_block"><br>
-  <img align="center" alt="MySql" height="40" width="110" src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
-  <img align="center" alt="Postgres" height="40" width="120" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
-</div>
 
  📫 Connect with me
 <div> 
