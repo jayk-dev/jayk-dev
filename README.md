@@ -12,9 +12,9 @@
 
 <br>
 
-### 🛠️ Technologies & Tools
+🛠️ Technologies & Tools
 
-- **Languages:** Java, JavaScript
+- **Languages:** JavaScript, Java
 - **Web:** HTML5, CSS3
 - **Interests:** Backend Development, Object-Oriented Programming, Software Architecture
  <div style="display: inline_block"><br>
@@ -25,17 +25,21 @@
 </div>
 
 <br>
-### 🌱 Currently Learning
+🌱 Currently Learning
 
 - Java and Object-Oriented Programming
 - Backend Development
 - Data Structures and Algorithms
 - Databases and SQL
+  <div style="display: inline_block"><br>
+  <img align="center" alt="MySql" height="30" width="40" src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
+  <img align="center" alt="Postgres" height="30" width="40" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
+</div>
 
-### 📫 Connect with me
+ 📫 Connect with me
 <div> 
-  <a href="https://instagram.com/jaaykuschen" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- <a href="https://discord.gg/jayk-dev" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
+ <a href="https://www.linkedin.com/in/jayne-dias-a1a99629b/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" target="_blank"></a> 
   <a href = "mailto:jaaykuschen@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
+
 
