@@ -32,14 +32,14 @@
 - Data Structures and Algorithms
 - Databases and SQL
   <div style="display: inline_block"><br>
-  <img align="center" alt="MySql" height="40" width="100" src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
-  <img align="center" alt="Postgres" height="40" width="100" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
+  <img align="center" alt="MySql" height="40" width="110" src="https://img.shields.io/badge/mysql-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white">
+  <img align="center" alt="Postgres" height="40" width="120" src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white">
 </div>
 
  📫 Connect with me
 <div> 
  <a href="https://www.linkedin.com/in/jayne-dias-a1a99629b/" target="_blank"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" target="_blank"></a> 
-  <a href = "mailto:jaaykuschen@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+  <a href = "mailto:jaaykuschen@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white" target="_blank"></a>
 </div>
 
 
