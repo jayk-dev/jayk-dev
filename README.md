@@ -6,7 +6,7 @@
 
 💻 Interested in Backend Development, Software Engineering, and Full Stack Development.
 
-📚 Currently developing my skills in Java, JavaScript, HTML, CSS, and programming fundamentals.
+📚 Currently developing my skills in Java, JavaScript and programming fundamentals.
 
 🌎 Open to remote internship opportunities in Brazil and internationally.
 
@@ -29,7 +29,6 @@
 
 - Java and Object-Oriented Programming
 - Backend Development
-- Data Structures and Algorithms
 - Databases and SQL
 
  📫 Connect with me
